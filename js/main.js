@@ -86,21 +86,21 @@ continueButton.addEventListener("click", function () {
 }
 
 const photos = [
-    { src: "images/Ayi.jpg",            title: "Ayi Hirono",             text: "I'm not gonna lie when I say you're the cutest Hirono ever. I want this one for me, may I?" },
-    { src: "images/First chibi.jpg", title: "It's us",  text: "For Merlin's sake, I wanna kiss your hands then hold it" },
-    { src: "images/Nji.jpg",            title: "Nji Hirono",             text: "Kalau yang lain lovebird, aku mau gak jadi lovehirono Ayi? Mau mauu" },
-    { src: "images/Youre the good.jpg", title: "God's best painting", text: "I hate it when you wear that glasses, the way you slightly tilt your bangs, wear a casual tee, make it all look effortlessly good on you, and somehow had me falling for you like a fool" },
-    { src: "images/First time we meet.jpg", title: "Hi, my future lover",  text: "This would never be my regret" },
-    { src: "images/The best for last.jpg", title: "First kiss",  text: "If this is how you say hello, I'd hate to see you say goodbye" },
-    { src: "images/I'll always reach you.jpg", title: "Reach",  text: "Perhaps, it's the most familiar way back" },
-    { src: "images/Face card.jpg", title: "Face card never declined",  text: "Verification succeeded, may I ask for more verification?" },
-    { src: "images/Prettiest.jpg", title: "Sweetest",  text: "If you were my dream, I'd probably sleep a little longer" },
-    { src: "images/My Jose.jpg", title: "Morning", text: "You know how to fill my energy in the morning with being the prettiest human form" },
-    { src: "images/Daint Adnan Husain.jpg", title: "Hold you", text: "I'd like to hold you, if only for a moment" },
-    { src: "images/Happy weekend.jpg", title: "Best morning view", text: "Oh to wake up in the morning next to you" },
-    { src: "images/Pardon.jpg", title: "Prettiest", text: "I can tell you're the reason why love songs exist" },
-    { src: "images/Bodoamat.jpg", title: "Like a duck", text: "Lucu banget, Ay. Cantik, gemes, breathtaking, gorgeous, divine, lovely, graceful, stunning, admirable. Is the cutest people like to say bodoamat?" },
-    { src: "images/Christmas.jpg", title: "Christmas", text: "I owe you with all of my love" },
+    { src: "Images/Ayi.jpg",            title: "Ayi Hirono",             text: "I'm not gonna lie when I say you're the cutest Hirono ever. I want this one for me, may I?" },
+    { src: "Images/First chibi.jpg", title: "It's us",  text: "For Merlin's sake, I wanna kiss your hands then hold it" },
+    { src: "Images/Nji.jpg",            title: "Nji Hirono",             text: "Kalau yang lain lovebird, aku mau gak jadi lovehirono Ayi? Mau mauu" },
+    { src: "Images/Youre the good.jpg", title: "God's best painting", text: "I hate it when you wear that glasses, the way you slightly tilt your bangs, wear a casual tee, make it all look effortlessly good on you, and somehow had me falling for you like a fool" },
+    { src: "Images/First time we meet.jpg", title: "Hi, my future lover",  text: "This would never be my regret" },
+    { src: "Images/The best for last.jpg", title: "First kiss",  text: "If this is how you say hello, I'd hate to see you say goodbye" },
+    { src: "Images/I'll always reach you.jpg", title: "Reach",  text: "Perhaps, it's the most familiar way back" },
+    { src: "Images/Face card.jpg", title: "Face card never declined",  text: "Verification succeeded, may I ask for more verification?" },
+    { src: "Images/Prettiest.jpg", title: "Sweetest",  text: "If you were my dream, I'd probably sleep a little longer" },
+    { src: "Images/My Jose.jpg", title: "Morning", text: "You know how to fill my energy in the morning with being the prettiest human form" },
+    { src: "Images/Daint Adnan Husain.jpg", title: "Hold you", text: "I'd like to hold you, if only for a moment" },
+    { src: "Images/Happy weekend.jpg", title: "Best morning view", text: "Oh to wake up in the morning next to you" },
+    { src: "Images/Pardon.jpg", title: "Prettiest", text: "I can tell you're the reason why love songs exist" },
+    { src: "Images/Bodoamat.jpg", title: "Like a duck", text: "Lucu banget, Ay. Cantik, gemes, breathtaking, gorgeous, divine, lovely, graceful, stunning, admirable. Is the cutest people like to say bodoamat?" },
+    { src: "Images/Christmas.jpg", title: "Christmas", text: "I owe you with all of my love" },
 ];
 
 /* Hang all 15 photos */
