@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Next Day</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+
+<body>
+
+    <main class="invitation">
+        <p class="greeting">A note for another January</p>
+
+        <h1>The Next Day</h1>
+
+        <p class="description">
+            Before we leave this year behind,
+            there's a little more to the story.
+        </p>
+
+        <button id="openButton">OPEN THE INVITATION</button>
+    </main>
+
+    <section id="invitationPage" class="hidden">
+        <p class="greeting">A note for another January</p>
+
+        <h1>Hi, Ayi.</h1>
+
+        <p class="description">
+            Another year has passed, and here we are,
+            turning another page.
+            Meeting another January once more,
+            leaving behind December I hope we'll still share when the next one comes.
+        </p>
+
+        <button id="continueButton">TURN THE PAGE</button>
+    </section>
+
+    <section id="archivePage" class="hidden">
+    <div class="museum-header">
+        <p class="greeting">Things in passing</p>
+        <h1>The 2026 Archive</h1>
+        <p class="description">For a moment, let's look back.
+            Some pieces deserve a place to stay.</p>
+    </div>
+
+    <main class="museum-room">
+        <div class="gallery-wall">
+            <div class="face ceiling"></div>
+            <div class="face gallery-floor"></div>
+            <div class="face back">
+                <button class="photo-frame photo-center" data-photo="1">
+                    <img src="images/First chibi.jpg" alt="It's us">
+                </button>
+                <div class="frame-hint">Click a frame</div>
+            </div>
+            <div class="face left">
+                <button class="photo-frame photo-left" data-photo="0">
+                    <img src="images/Ayi.jpg" alt="Ayi">
+                </button>
+            </div>
+            <div class="face right">
+                <button class="photo-frame photo-right" data-photo="2">
+                    <img src="images/Nji.jpg" alt="Nji">
+                </button>
+            </div>
+            <div class="chandelier"></div>
+        </div>
+        <div class="dim"></div>
+        <div class="curtain front l"></div>
+        <div class="curtain front r"></div>
+        <div class="valance"></div>
+        <div class="room-label">STAR SPACE</div>
+    </main>
+
+    <div class="swipe-hint">
+        <p>There are still a few things to look forward to</p>
+        <small>Swipe down to the next room</small>
+    </div>
+</section>
+
+<div class="night-rooms" id="nightRooms">
+
+<section id="wishingPage" class="hidden">
+    <div class="wishing-header">
+        <p class="greeting">When the next day comes</p>
+        <h1>Things to Take Into 2027</h1>
+        <p class="description">Three wishes to keep.</p>
+    </div>
+
+    <div class="gacha">
+        <div class="gacha-cap"></div>
+        <div class="gacha-dome" aria-hidden="true">
+            <i data-s="★"></i><i data-s="♥"></i><i data-s="☾"></i><i data-s="✦"></i><i data-s="★"></i><i data-s="♥"></i><i data-s="✦"></i><i data-s="☾"></i><i data-s="★"></i><i data-s="♥"></i><i data-s="✦"></i>
+        </div>
+        <div class="gacha-body">
+            <button id="gachaKnob" aria-label="Putar gachapon"><span></span></button>
+            <div class="gacha-chute">
+                <button id="gachaCapsule" hidden aria-label="Buka kapsul"></button>
+            </div>
+        </div>
+    </div>
+
+    
+<p id="gachaStatus" aria-live="polite">Turn the knob</p>
+<ol id="wishList"></ol>
+<button id="gachaReset" hidden>Play again</button>
+
+<div class="ayi-wishes" id="ayiWishArea" hidden>
+
+    <p class="greeting">A place for what you hope for</p>
+    <h2>Three Wishes from You</h2>
+
+    <p class="wish-intro">
+        It's your turn.
+        Write down what you'd like the new year to bring.
+    </p>
+
+    <p class="wish-notice">
+        Your wishes will be saved
+    </p>
+
+    <form id="ayiWishForm">
+
+        <label for="ayiWishText">
+            <span id="ayiWishProgress">Wish 1 of 3</span>
+        </label>
+
+        <textarea
+            id="ayiWishText"
+            maxlength="1000"
+            placeholder="A place for what you hope for..."
+            required
+        ></textarea>
+
+        <button type="submit" id="submitAyiWish">
+            KEEP THE STARS
+        </button>
+
+    </form>
+
+    <p id="ayiWishStatus" aria-live="polite"></p>
+
+    <div id="ayiWishStars"></div>
+
+    <button type="button" id="sendStarsButton" hidden>
+        RELEASE THE STARS
+    </button>
+
+</div>
+
+<p class="right-hint" id="rightHint" hidden>Swipe to the next room</p>
+
+</section>
+
+<section id="fireworksPage" class="fireworks-page">
+    <div class="fireworks-content">
+        <p class="greeting">When the sky comes alive</p>
+        <h1>Make a Spark</h1>
+        <p>Let's put the pieces together and watch them shine.</p>
+
+        <div class="fireworks-game" id="fireworksGame">
+
+    <div class="firework-board" id="fireworkBoard">
+        <div class="firework-center" id="fireworkCenter">
+            ✦
+        </div>
+    </div>
+
+    <div class="firework-pieces" id="fireworkPieces">
+        <div class="firework-piece" draggable="true" data-piece="1">✦</div>
+        <div class="firework-piece" draggable="true" data-piece="2">✧</div>
+        <div class="firework-piece" draggable="true" data-piece="3">✦</div>
+    </div>
+
+    <p id="fireworkStatus">
+        Drag the little sparks into their places.
+    </p>
+
+    </div>
+</section>
+
+<section id="confessionPage" class="confession-page">
+</section>
+
+</div>
+
+    <dialog class="viewer" aria-label="Galeri foto">
+        <button class="viewer-close">CLOSE</button>
+        <div class="viewer-track"></div>
+        <div class="viewer-nav">
+            <button class="viewer-prev" aria-label="Foto sebelumnya">&#8249;</button>
+            <span class="viewer-count"></span>
+            <button class="viewer-next" aria-label="Foto selanjutnya">&#8250;</button>
+        </div>
+    </dialog>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
